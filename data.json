@@ -1,0 +1,106 @@
+{
+ "name": "Maulana Isnaini",
+ "role": "Marketing Communication, Multimedia & Video Editor",
+ "edu": "S1 Manajemen, Universitas Terbuka (semester 5) · PKBM Bintang Alif (2021)",
+ "lang": "Indonesia & Inggris",
+ "intro": "Saya Maulana Isnaini (Maul). Marketing Communication, Multimedia & Video Editor dengan pengalaman lebih dari 4 tahun.",
+ "about1": "Saya mengelola produksi konten visual dari perencanaan konsep hingga eksekusi akhir, untuk kebutuhan korporasi maupun kampanye pemasaran.",
+ "about2": "Adaptif terhadap tantangan baru, dan bisa bekerja efektif secara mandiri maupun dalam tim lintas fungsi.",
+ "wa": "0811727728",
+ "email": "maulnaisn@gmail.com",
+ "ig": "pkuhuntersz",
+ "exp": [
+  {
+   "pos": "Marketing Communication",
+   "org": "Telkomsel (Regional Sumbagteng)",
+   "period": "2023 – 2026",
+   "desc": "Merancang materi presentasi korporat, aset visual promosi, dan konsep aktivasi merek. Memproduksi serta menyunting video kampanye dan dokumentasi dengan software profesional dan teknologi AI."
+  },
+  {
+   "pos": "Creative Marketing",
+   "org": "PT. Radio Gemaria Poespa Sriindrapura",
+   "period": "Juni – November 2023",
+   "desc": "Desain grafis untuk promosi dan penyiaran, dokumentasi kegiatan, pengelolaan media sosial, serta dukungan teknis dan kreatif event."
+  },
+  {
+   "pos": "Kasir",
+   "org": "Angkasa Mart Group",
+   "period": "Februari – Mei 2023",
+   "desc": "Melayani pelanggan, menangani transaksi harian, serta mengecek stok dan menata display."
+  },
+  {
+   "pos": "Video Editor (YouTube)",
+   "org": "Freelance / Content Creator",
+   "period": "2020 – 2021",
+   "desc": "Menulis naskah, mengambil gambar, menyunting video, dan menjadwalkan publikasi konten."
+  }
+ ],
+ "works": [
+  {
+   "title": "Time Freeze",
+   "cat": "Video",
+   "short": "Video 8 detik: waktu berhenti, kamera menyorot keindahan gedung.",
+   "brief": "Menampilkan gedung layanan secara menarik dalam video yang sangat singkat.",
+   "done": "Konsep dan prompt video sinematik untuk Google Flow (Veo), memadukan cerita kejar-kejaran dengan beauty shot arsitektur.",
+   "link": "",
+   "art": "TF",
+   "img": "",
+   "video": ""
+  },
+  {
+   "title": "Iklan Layar Terbelah",
+   "cat": "Naskah",
+   "short": "Script iklan jaringan dengan perbandingan dua sisi.",
+   "brief": "Menunjukkan perbedaan pengalaman jaringan dengan cara yang langsung terlihat.",
+   "done": "Naskah dan storyboard berdurasi sekitar 26 detik dengan latar lokal Batam dan Kepulauan Riau.",
+   "link": "",
+   "art": "AD",
+   "img": "",
+   "video": ""
+  },
+  {
+   "title": "Carousel Edukasi",
+   "cat": "Desain",
+   "short": "Edukasi pembayaran tagihan dengan gaya Gen Z.",
+   "brief": "Membuat informasi pembayaran tagihan tidak terasa membosankan.",
+   "done": "Carousel Instagram dengan sudut kreatif yang ringan agar informasi layanan lebih mudah dicerna.",
+   "link": "",
+   "art": "CR",
+   "img": "",
+   "video": ""
+  },
+  {
+   "title": "Poster Promo Mitra",
+   "cat": "Desain",
+   "short": "Satu materi promo untuk banyak ukuran.",
+   "brief": "Materi promo yang seragam untuk kanal digital dan cetak.",
+   "done": "Sistem poster promo untuk feed, story, banner, dan cetak dengan tata letak yang konsisten.",
+   "link": "",
+   "art": "PP",
+   "img": "",
+   "video": ""
+  },
+  {
+   "title": "Explainer Fiber Optic",
+   "cat": "Video",
+   "short": "Internet pakai cahaya? Dijelaskan lewat motion.",
+   "brief": "Menjelaskan topik teknis dengan visual yang mudah diikuti.",
+   "done": "Video motion graphics vertikal 9:16 yang dibuat dari naskah voiceover.",
+   "link": "",
+   "art": "FO",
+   "img": "",
+   "video": ""
+  },
+  {
+   "title": "Booth & Perlengkapan",
+   "cat": "Desain",
+   "short": "Blueprint meja counter dan flyer stand.",
+   "brief": "Gambaran ukuran dan bentuk perlengkapan sebelum diproduksi.",
+   "done": "Gambar teknis berikut simulasi 3D untuk kebutuhan aktivasi dan layanan di lapangan.",
+   "link": "",
+   "art": "3D",
+   "img": "",
+   "video": ""
+  }
+ ]
+}
